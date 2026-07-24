@@ -1,0 +1,1 @@
+The various recovery mechanisms were reviewed in vi, and my observations regarding this were recorded in the file called vi_recovery.txt, which proved that the recovery approach using swap files with the -r option is the only feasible approach for pre-save crashes.

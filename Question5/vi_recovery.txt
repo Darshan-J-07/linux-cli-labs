@@ -1,0 +1,14 @@
+Recovery Mechanisms Evaluation:
+
+Swap files (.swp): Automatically created by vi for storing unsaved changes. It is the main safeguard from crashes.
+
+Undo history: Helpful in an ongoing session but becomes invalid during a crash.
+
+Registers: Keep deleted or yanked text in RAM. They get invalidated due to a crash.
+
+Backup files (~): Keep the previous save of the file but do not record any unsaved changes.
+
+Auto-recovery: In-built function using the swap file to retrieve the contents of the buffer.
+
+Strategy and Rationale for Reconstructing Buffer Content:
+The best method for recovering buffer content in case of a system crash is Swap File Auto-Recovery (vi -r filename.conf). Since there is no save at the time of the crash, neither the backup files nor the undo history can be used because they need either disk save or RAM.

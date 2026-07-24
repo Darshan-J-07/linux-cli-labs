@@ -1,0 +1,1 @@
+tail –f command is used for analyzing new logs in real time. Pipes “|” transfer the information into grep in order to get certain ERRORs. Command tee -a saves this flow of information to create separate report files, while > /dev/null directs the output of unnecessary data.

@@ -1,0 +1,1 @@
+The function open() ensures that the file creation process is done securely and the records of employees are written into it using the write() command. This file pointer offset is moved using the function lseek() to update and retrieve the records from it without rewriting the whole file using the commands read() and close().

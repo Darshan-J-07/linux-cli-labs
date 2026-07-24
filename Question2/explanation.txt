@@ -1,0 +1,1 @@
+The function fork() helps to create a child process that will execute the task for the server. The parent process keeps track of this child process, and when it finds that the child process does not respond anymore, the parent process kills the child process using the signal SIGKILL. This is done through the function kill().
